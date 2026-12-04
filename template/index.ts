@@ -17,7 +17,7 @@ console.log(
   chalk.red.bold(`
 ★  ☆  ✨  🎄  ✨  ☆  ★
  🎅 ADVENT OF CODE 🎅
-   ★  ☆  2025  ☆  ★
+   ★  ☆  2026  ☆  ★
 ★  ☆  ✨  🎄  ✨  ☆  ★
   `)
 );
